@@ -9,11 +9,11 @@
 <text class="t" x="25" y="35">Most Used Languages</text>
 <mask id="m"><rect x="25" y="55" width="445" height="8" rx="4" fill="#fff"/></mask>
 <g mask="url(#m)" class="b">
-<rect x="25.0" y="55" width="340.4" height="8" fill="#3178c6"/>
-<rect x="365.4" y="55" width="68.7" height="8" fill="#f1e05a"/>
-<rect x="434.1" y="55" width="11.5" height="8" fill="#3572A5"/>
-<rect x="445.6" y="55" width="10.7" height="8" fill="#00B4AB"/>
-<rect x="456.3" y="55" width="5.7" height="8" fill="#00A2FF"/>
+<rect x="25.0" y="55" width="340.6" height="8" fill="#3178c6"/>
+<rect x="365.6" y="55" width="68.6" height="8" fill="#f1e05a"/>
+<rect x="434.2" y="55" width="11.5" height="8" fill="#3572A5"/>
+<rect x="445.7" y="55" width="10.7" height="8" fill="#00B4AB"/>
+<rect x="456.4" y="55" width="5.7" height="8" fill="#00A2FF"/>
 <rect x="462.1" y="55" width="4.7" height="8" fill="#4F5D95"/>
 <rect x="466.8" y="55" width="2.0" height="8" fill="#b07219"/>
 <rect x="468.8" y="55" width="1.2" height="8" fill="#ff5a03"/>
