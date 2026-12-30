@@ -9,10 +9,10 @@
 <text class="t" x="25" y="35">Most Used Languages</text>
 <mask id="m"><rect x="25" y="55" width="445" height="8" rx="4" fill="#fff"/></mask>
 <g mask="url(#m)" class="b">
-<rect x="25.0" y="55" width="340.6" height="8" fill="#3178c6"/>
-<rect x="365.6" y="55" width="68.6" height="8" fill="#f1e05a"/>
-<rect x="434.2" y="55" width="11.5" height="8" fill="#3572A5"/>
-<rect x="445.7" y="55" width="10.7" height="8" fill="#00B4AB"/>
+<rect x="25.0" y="55" width="341.2" height="8" fill="#3178c6"/>
+<rect x="366.2" y="55" width="68.2" height="8" fill="#f1e05a"/>
+<rect x="434.4" y="55" width="11.4" height="8" fill="#3572A5"/>
+<rect x="445.8" y="55" width="10.6" height="8" fill="#00B4AB"/>
 <rect x="456.4" y="55" width="5.7" height="8" fill="#00A2FF"/>
 <rect x="462.1" y="55" width="4.7" height="8" fill="#4F5D95"/>
 <rect x="466.8" y="55" width="2.0" height="8" fill="#b07219"/>
@@ -20,10 +20,10 @@
 </g>
 <circle cx="30" cy="86" r="5" fill="#3178c6"/>
 <text class="l" x="43" y="90">TypeScript</text>
-<text class="p" x="131" y="90">76.5%</text>
+<text class="p" x="131" y="90">76.7%</text>
 <circle cx="265" cy="86" r="5" fill="#f1e05a"/>
 <text class="l" x="278" y="90">JavaScript</text>
-<text class="p" x="366" y="90">15.4%</text>
+<text class="p" x="366" y="90">15.3%</text>
 <circle cx="30" cy="112" r="5" fill="#3572A5"/>
 <text class="l" x="43" y="116">Python</text>
 <text class="p" x="99" y="116">2.6%</text>
